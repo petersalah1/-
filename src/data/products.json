@@ -28,12 +28,12 @@
   },
   {
     "id": "sugarcane-juice",
-    "name": "Fresh Sugarcane Juice",
+    "name": "عصير قصب طبيعي",
     "price": 22,
     "category": "Drinks",
     "image": "https://cdn.pixabay.com/photo/2020/07/09/20/05/sugarcane-5388628_1280.jpg",
     "imageFallback": "images/sugarcane-juice.webp",
-    "description": "A 300 mL cup of freshly pressed sugarcane juice, served chilled."
+    "description": "كوب سعة 300 مل من عصير قصب السكر المعصور طازجاً، يُقدَّم مبرداً."
   },
   {
     "id": "pantry-jar",
