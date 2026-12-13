@@ -1,0 +1,119 @@
+[
+  {
+    "id": "stoneware-mug",
+    "name": "Ceramic Mug & Saucer",
+    "price": 195,
+    "category": "Coffee & Tea",
+    "image": "https://images.unsplash.com/photo-1607800412919-a7a46de86c31?auto=format&fit=max&w=1100&q=84",
+    "imageFallback": "images/stoneware-mug.webp",
+    "description": "A ceramic mug and matching saucer for slow mornings and evening hot drinks."
+  },
+  {
+    "id": "wood-bowls",
+    "name": "Wooden Serving Bowls",
+    "price": 285,
+    "category": "Tableware",
+    "image": "https://images.pexels.com/photos/6962755/pexels-photo-6962755.jpeg?w=1000",
+    "imageFallback": "images/wood-bowls.webp",
+    "description": "Three nested wooden bowls for snacks, sides, or sharing dishes."
+  },
+  {
+    "id": "oak-board",
+    "name": "Wooden Serving Board",
+    "price": 350,
+    "category": "Tableware",
+    "image": "https://images.unsplash.com/photo-1654158168200-f8e241edb386?auto=format&fit=max&w=1100&q=84",
+    "imageFallback": "images/oak-board.webp",
+    "description": "A wooden board with space for breads, cheeses, and a few bites to share."
+  },
+  {
+    "id": "sugarcane-juice",
+    "name": "Fresh Sugarcane Juice",
+    "price": 22,
+    "category": "Drinks",
+    "image": "https://cdn.pixabay.com/photo/2020/07/09/20/05/sugarcane-5388628_1280.jpg",
+    "imageFallback": "images/sugarcane-juice.webp",
+    "description": "A 300 mL cup of freshly pressed sugarcane juice, served chilled."
+  },
+  {
+    "id": "pantry-jar",
+    "name": "Glass Pantry Jar Set",
+    "price": 220,
+    "category": "Storage",
+    "image": "https://images.unsplash.com/photo-1645869794108-400133a0c1c6?auto=format&fit=max&w=1100&q=84",
+    "imageFallback": "images/pantry-jar.webp",
+    "description": "Clear glass jars for keeping dried herbs and tea visible on the shelf."
+  },
+  {
+    "id": "linen-towels",
+    "name": "Cotton Hand Towels",
+    "price": 245,
+    "category": "Kitchen Textiles",
+    "image": "https://images.unsplash.com/photo-1684248655527-46bee8e79029?auto=format&fit=max&w=1100&q=84",
+    "imageFallback": "images/linen-towels.webp",
+    "description": "Soft neutral towels that look at home by the kitchen sink."
+  },
+  {
+    "id": "floral-teapot",
+    "name": "Floral Ceramic Teapot",
+    "price": 490,
+    "category": "Coffee & Tea",
+    "image": "https://images.unsplash.com/photo-1600536347460-b07c77b9472c?auto=format&fit=max&w=1100&q=84",
+    "imageFallback": "images/floral-teapot.webp",
+    "description": "A floral teapot with a curved handle and a long pouring spout."
+  },
+  {
+    "id": "woven-basket",
+    "name": "Woven Organizer Basket",
+    "price": 320,
+    "category": "Storage",
+    "image": "https://images.pexels.com/photos/12181250/pexels-photo-12181250.jpeg?w=1000",
+    "imageFallback": "images/woven-basket.webp",
+    "description": "A divided wicker basket with a carry handle for sorting small items."
+  },
+  {
+    "id": "glass-pitcher",
+    "name": "Glass Serving Pitcher",
+    "price": 365,
+    "category": "Tableware",
+    "image": "https://images.pexels.com/photos/2013803/pexels-photo-2013803.jpeg?w=1000",
+    "imageFallback": "images/glass-pitcher.webp",
+    "description": "A clear pitcher with a wide handle for pouring iced tea or lemonade."
+  },
+  {
+    "id": "dinner-napkins",
+    "name": "Dinner Napkins",
+    "price": 175,
+    "category": "Kitchen Textiles",
+    "image": "https://images.pexels.com/photos/6173345/pexels-photo-6173345.jpeg?w=1000",
+    "imageFallback": "images/dinner-napkins.webp",
+    "description": "Folded light-colored napkins for a simple table setting."
+  },
+  {
+    "id": "table-napkin",
+    "name": "Linen Table Napkin",
+    "price": 260,
+    "category": "Kitchen Textiles",
+    "image": "https://images.pexels.com/photos/7303978/pexels-photo-7303978.jpeg?w=1000",
+    "imageFallback": "images/table-napkin.webp",
+    "description": "A lightweight linen napkin that pairs well with neutral tableware."
+  },
+  {
+    "id": "cups-set",
+    "name": "White Cup Set",
+    "price": 310,
+    "category": "Coffee & Tea",
+    "image": "https://images.unsplash.com/photo-1520227404105-5f086396b3ba?auto=format&fit=max&w=1100&q=84",
+    "imageFallback": "images/cups-set.webp",
+    "description": "A set of white ceramic cups for serving coffee to a few guests."
+  },
+  {
+    "id": "cookware-set",
+    "name": "Orange Cookware Set",
+    "price": 415,
+    "category": "Cookware",
+    "image": "https://images.unsplash.com/photo-1556911164-1297abe8527c?auto=format&fit=max&w=1100&q=84",
+    "imageFallback": "images/cookware-set.webp",
+    "description": "Bright orange pots with fitted lids, shown as a matching set."
+  }
+]

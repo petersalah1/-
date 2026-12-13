@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <defs>
+    <linearGradient id="a" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e8ac85"/><stop offset="1" stop-color="#a75636"/></linearGradient>
+    <pattern id="p" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h12M0 0v12" stroke="#fff" stroke-opacity=".26" stroke-width="2"/></pattern>
+  </defs>
+  <path fill="#f6decb" d="M0 0h480v320H0z"/>
+  <circle cx="240" cy="154" r="116" fill="#fff" opacity=".30"/>
+  <circle cx="240" cy="154" r="132" fill="none" stroke="#fff" opacity=".38"/>
+  <ellipse cx="240" cy="244" rx="105" ry="13" fill="#29213a" opacity=".12"/>
+  <path d="M287 130h22a29 29 0 0 1 0 58h-23" fill="none" stroke="#b97151" stroke-width="14"/>
+  <path d="M158 117h133l-11 92q-4 27-32 27h-47q-28 0-32-27z" fill="url(#a)"/>
+  <ellipse cx="224.5" cy="117" rx="66.5" ry="19" fill="#f1bc9b"/><ellipse cx="224.5" cy="117" rx="55" ry="11" fill="#945739"/>
+  <path d="M178 174q44 14 101 0m-98 16q44 13 96 0m-93 16q44 12 91 0" fill="none" stroke="#fbd8b8" stroke-opacity=".64" stroke-width="3"/>
+</svg>
