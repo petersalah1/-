@@ -2,7 +2,7 @@ import { createContext, useState } from 'react';
 import products from './data/products.json';
 
 export const CartContext = createContext(null);
-const storageKey = 'rokn-demo-cart';
+const storageKey = 'ember-wick-demo-cart';
 
 function readCart() {
   try {

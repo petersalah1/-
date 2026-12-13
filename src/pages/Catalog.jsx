@@ -9,60 +9,47 @@ export default function Catalog() {
   const [category, setCategory] = useState('');
   const query = search.trim().toLowerCase();
 
-  // البحث والقسم لازم يطابقوا في نفس الوقت علشان المنتج يظهر.
+  // البحث والعيلة العطرية لازم يطابقوا في نفس الوقت علشان الشمعة تظهر.
   const results = products.filter((product) =>
-    product.name.toLowerCase().includes(query) && (!category || product.category === category),
+    `${product.name} ${product.notes}`.toLowerCase().includes(query) && (!category || product.category === category),
   );
 
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-gray-900 text-white">
-        <img src="./images/hero.webp" alt="" className="absolute inset-0 -z-20 size-full object-cover object-[center_54%]" />
-        <div className="absolute inset-0 -z-10 bg-linear-to-r from-gray-950/90 via-gray-950/60 to-gray-950/25" />
-        <div className="shell flex min-h-[360px] items-center py-14 sm:min-h-[420px] sm:py-16">
-          <div className="max-w-xl">
-            <p className="mb-4 inline-block rounded-full border border-white/30 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white">Home &amp; Kitchen</p>
-            <h1 className="text-[2.55rem] leading-[1.06] font-bold tracking-tight text-balance sm:text-6xl">Everyday essentials for a well-loved home.</h1>
-            <p className="mt-5 max-w-md text-base leading-relaxed text-gray-100 sm:text-lg">Discover simple pieces for cooking, serving, and keeping your space in order.</p>
-            <button className="button button-primary mt-6" type="button" onClick={() => document.getElementById('catalog-title').focus()}>
-              Browse Products <span className="ms-2" aria-hidden="true">↓</span>
-            </button>
+      <section className="relative isolate overflow-hidden bg-[#1f1416] text-white">
+        <img src="./images/hero.webp" alt="" className="absolute inset-y-0 right-0 -z-20 h-full w-full object-cover object-[center_64%] opacity-75 sm:w-[64%] sm:opacity-100" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-r from-[#1f1416] via-[#1f1416]/85 to-[#1f1416]/10" />
+        <div className="shell flex min-h-[410px] items-center py-16 sm:min-h-[470px] sm:py-20">
+          <div className="max-w-[37rem]">
+            <p className="eyebrow mb-5 text-brass">The Scented Candle Collection</p>
+            <h1 className="font-display text-[2.95rem] leading-[.99] tracking-tight sm:text-[4.6rem]">A softer light.<br />A scent of your own.</h1>
+            <p className="mt-6 max-w-sm text-base leading-relaxed text-[#f0e2d8] sm:text-lg">From warm amber to fresh eucalyptus, find a scented candle for the way you want your room to feel.</p>
+            <button className="button mt-7 bg-brass px-6 text-[#2f1c1f] hover:bg-[#f7d8b5]" type="button" onClick={() => document.getElementById('catalog-title').focus()}>Shop the Collection <span className="ms-2" aria-hidden="true">↓</span></button>
           </div>
         </div>
       </section>
-      <section className="shell pt-9 sm:pt-12" aria-labelledby="catalog-title">
-        <div className="mb-5 flex flex-wrap items-end justify-between gap-x-5 gap-y-2">
+      <section className="shell pt-10 sm:pt-14" aria-labelledby="catalog-title">
+        <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="text-sm font-bold text-accent">Our Products</p>
-            <h2 id="catalog-title" tabIndex="-1" className="mt-1 scroll-mt-24 text-3xl font-bold tracking-tight sm:text-4xl">Shop Home &amp; Kitchen</h2>
+            <p className="eyebrow text-accent">Find your fragrance</p>
+            <h2 id="catalog-title" tabIndex="-1" className="mt-2 scroll-mt-24 font-display text-4xl tracking-tight sm:text-5xl">Shop Scented Candles</h2>
           </div>
-          <p className="text-sm text-muted" aria-live="polite">{results.length} {results.length === 1 ? 'product' : 'products'}</p>
+          <p className="text-sm text-muted" aria-live="polite">{results.length} {results.length === 1 ? 'candle' : 'candles'}</p>
         </div>
-        <div className="mb-5 grid grid-cols-1 gap-3 sm:grid-cols-[2fr_1fr] sm:gap-4">
-          <label>
-            <span className="mb-1.5 block text-sm font-semibold">Search</span>
-            <input type="search" className="field" placeholder="Search by product name" value={search}
-              onChange={(event) => setSearch(event.target.value)} />
-          </label>
-          <label>
-            <span className="mb-1.5 block text-sm font-semibold">Category</span>
-            <select className="field" value={category} onChange={(event) => setCategory(event.target.value)}>
-              <option value="">All Categories</option>
-              {categories.map((name) => <option key={name} value={name}>{name}</option>)}
-            </select>
-          </label>
+        <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-[2fr_1fr] sm:gap-4">
+          <label><span className="mb-1.5 block text-sm font-semibold">Search</span><input type="search" className="field" placeholder="Try amber, vanilla, or rose" value={search} onChange={(event) => setSearch(event.target.value)} /></label>
+          <label><span className="mb-1.5 block text-sm font-semibold">Scent family</span><select className="field" value={category} onChange={(event) => setCategory(event.target.value)}>
+            <option value="">All Scents</option>
+            {categories.map((name) => <option key={name} value={name}>{name}</option>)}
+          </select></label>
         </div>
+        <p className="mb-6 mt-3 text-xs text-muted">Photos, prices, and approximate burn times are for this demo.</p>
         {results.length > 0 ? (
-          <div className="grid grid-cols-1 gap-4 min-[360px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4 min-[360px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 lg:gap-5">
             {results.map((product) => <ProductCard key={product.id} product={product} />)}
           </div>
         ) : (
-          <div className="panel p-8 text-center">
-            <p className="font-bold">No products match your search.</p>
-            <button type="button" className="button button-light mt-3" onClick={() => { setSearch(''); setCategory(''); }}>
-              Clear Filters
-            </button>
-          </div>
+          <div className="panel p-8 text-center"><p className="font-bold">No candles match your search.</p><button type="button" className="button button-light mt-3" onClick={() => { setSearch(''); setCategory(''); }}>Clear Filters</button></div>
         )}
       </section>
     </>

@@ -10,7 +10,7 @@
     "tailwindcss": "^4.3.5",
     "vite": "^7.3.8"
   },
-  "name": "rokn-store",
+  "name": "ember-and-wick",
   "version": "1.0.0",
   "type": "module",
   "scripts": {

@@ -8,7 +8,7 @@ export default function Cart() {
   return (
     <section className="shell pt-6 sm:pt-10">
       <Link className="text-sm font-bold text-accent hover:underline" to="/">← Continue Shopping</Link>
-      <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Shopping Cart</h1>
+      <h1 className="mt-4 font-display text-4xl tracking-tight sm:text-5xl">Shopping Cart</h1>
       {lines.length === 0 ? (
         <div className="panel mt-5 p-10 text-center">
           <p className="font-bold">Your cart is empty.</p>
@@ -20,7 +20,7 @@ export default function Cart() {
             {lines.map(({ id, quantity, product }) => (
               <li key={id} className="flex flex-wrap items-center gap-3 p-4 sm:gap-4 sm:p-5">
                 <Link to={`/products/${id}`} className="w-16 shrink-0 sm:w-24" aria-label={`Details for ${product.name}`}>
-                  <ProductImage product={product} className="rounded-xl" />
+                  <ProductImage image={product.images[0]} className="aspect-square rounded-xl" />
                 </Link>
                 <div className="min-w-28 flex-1">
                   <Link className="font-bold hover:underline" to={`/products/${id}`}>{product.name}</Link>

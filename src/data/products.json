@@ -1,119 +1,218 @@
 [
   {
-    "id": "stoneware-mug",
-    "name": "Ceramic Mug & Saucer",
-    "price": 195,
-    "category": "Coffee & Tea",
-    "image": "https://images.unsplash.com/photo-1607800412919-a7a46de86c31?auto=format&fit=max&w=1100&q=84",
-    "imageFallback": "images/stoneware-mug.webp",
-    "description": "A ceramic mug and matching saucer for slow mornings and evening hot drinks."
+    "id": "amber-embers",
+    "name": "Amber Embers",
+    "category": "Warm",
+    "notes": "Amber · Cedarwood · Vanilla",
+    "grams": 220,
+    "burnHours": 32,
+    "price": 390,
+    "description": "A resinous amber with cedar and soft vanilla. Light it when the evening starts to slow down.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/7004682/pexels-photo-7004682.jpeg?w=1000",
+        "fallback": "images/amber-embers.webp",
+        "alt": "Amber Embers candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7004681/pexels-photo-7004681.jpeg?w=1000",
+        "fallback": "images/candle-7004681.webp",
+        "alt": "Amber glass candles burning together"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7004676/pexels-photo-7004676.jpeg?w=1000",
+        "fallback": "images/candle-7004676.webp",
+        "alt": "Amber glass jars arranged on wood"
+      }
+    ]
   },
   {
-    "id": "wood-bowls",
-    "name": "Wooden Serving Bowls",
-    "price": 285,
-    "category": "Tableware",
-    "image": "https://images.pexels.com/photos/6962755/pexels-photo-6962755.jpeg?w=1000",
-    "imageFallback": "images/wood-bowls.webp",
-    "description": "Three nested wooden bowls for snacks, sides, or sharing dishes."
-  },
-  {
-    "id": "oak-board",
-    "name": "Wooden Serving Board",
-    "price": 350,
-    "category": "Tableware",
-    "image": "https://images.unsplash.com/photo-1654158168200-f8e241edb386?auto=format&fit=max&w=1100&q=84",
-    "imageFallback": "images/oak-board.webp",
-    "description": "A wooden board with space for breads, cheeses, and a few bites to share."
-  },
-  {
-    "id": "sugarcane-juice",
-    "name": "عصير قصب طبيعي",
-    "price": 22,
-    "category": "Drinks",
-    "image": "https://cdn.pixabay.com/photo/2020/07/09/20/05/sugarcane-5388628_1280.jpg",
-    "imageFallback": "images/sugarcane-juice.webp",
-    "description": "كوب سعة 300 مل من عصير قصب السكر المعصور طازجاً، يُقدَّم مبرداً."
-  },
-  {
-    "id": "pantry-jar",
-    "name": "Glass Pantry Jar Set",
-    "price": 220,
-    "category": "Storage",
-    "image": "https://images.unsplash.com/photo-1645869794108-400133a0c1c6?auto=format&fit=max&w=1100&q=84",
-    "imageFallback": "images/pantry-jar.webp",
-    "description": "Clear glass jars for keeping dried herbs and tea visible on the shelf."
-  },
-  {
-    "id": "linen-towels",
-    "name": "Cotton Hand Towels",
-    "price": 245,
-    "category": "Kitchen Textiles",
-    "image": "https://images.unsplash.com/photo-1684248655527-46bee8e79029?auto=format&fit=max&w=1100&q=84",
-    "imageFallback": "images/linen-towels.webp",
-    "description": "Soft neutral towels that look at home by the kitchen sink."
-  },
-  {
-    "id": "floral-teapot",
-    "name": "Floral Ceramic Teapot",
-    "price": 490,
-    "category": "Coffee & Tea",
-    "image": "https://images.unsplash.com/photo-1600536347460-b07c77b9472c?auto=format&fit=max&w=1100&q=84",
-    "imageFallback": "images/floral-teapot.webp",
-    "description": "A floral teapot with a curved handle and a long pouring spout."
-  },
-  {
-    "id": "woven-basket",
-    "name": "Woven Organizer Basket",
+    "id": "vanilla-dusk",
+    "name": "Vanilla Dusk",
+    "category": "Warm",
+    "notes": "Vanilla bean · Tonka · Sandalwood",
+    "grams": 180,
+    "burnHours": 26,
     "price": 320,
-    "category": "Storage",
-    "image": "https://images.pexels.com/photos/12181250/pexels-photo-12181250.jpeg?w=1000",
-    "imageFallback": "images/woven-basket.webp",
-    "description": "A divided wicker basket with a carry handle for sorting small items."
+    "description": "Creamy vanilla with nutty tonka and a quiet sandalwood base.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6755742/pexels-photo-6755742.jpeg?w=1000",
+        "fallback": "images/vanilla-dusk.webp",
+        "alt": "Vanilla Dusk candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6755752/pexels-photo-6755752.jpeg?w=1000",
+        "fallback": "images/candle-6755752.webp",
+        "alt": "White candles with spices on a cream surface"
+      },
+      {
+        "url": "https://images.pexels.com/photos/12349435/pexels-photo-12349435.jpeg?w=1000",
+        "fallback": "images/candle-12349435.webp",
+        "alt": "White wax candle glowing in a square glass jar"
+      }
+    ]
   },
   {
-    "id": "glass-pitcher",
-    "name": "Glass Serving Pitcher",
-    "price": 365,
-    "category": "Tableware",
-    "image": "https://images.pexels.com/photos/2013803/pexels-photo-2013803.jpeg?w=1000",
-    "imageFallback": "images/glass-pitcher.webp",
-    "description": "A clear pitcher with a wide handle for pouring iced tea or lemonade."
+    "id": "eucalyptus-mist",
+    "name": "Eucalyptus Mist",
+    "category": "Fresh",
+    "notes": "Eucalyptus · Mint · White tea",
+    "grams": 180,
+    "burnHours": 26,
+    "price": 335,
+    "description": "Cool eucalyptus and mint with a delicate white tea finish.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/8101908/pexels-photo-8101908.jpeg?w=1000",
+        "fallback": "images/eucalyptus-mist.webp",
+        "alt": "Eucalyptus Mist candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6101296/pexels-photo-6101296.jpeg?w=1000",
+        "fallback": "images/candle-6101296.webp",
+        "alt": "Candle among eucalyptus leaves"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6311850/pexels-photo-6311850.jpeg?w=1000",
+        "fallback": "images/candle-6311850.webp",
+        "alt": "Green glass candles with leaves and cork lids"
+      }
+    ]
   },
   {
-    "id": "dinner-napkins",
-    "name": "Dinner Napkins",
-    "price": 175,
-    "category": "Kitchen Textiles",
-    "image": "https://images.pexels.com/photos/6173345/pexels-photo-6173345.jpeg?w=1000",
-    "imageFallback": "images/dinner-napkins.webp",
-    "description": "Folded light-colored napkins for a simple table setting."
-  },
-  {
-    "id": "table-napkin",
-    "name": "Linen Table Napkin",
-    "price": 260,
-    "category": "Kitchen Textiles",
-    "image": "https://images.pexels.com/photos/7303978/pexels-photo-7303978.jpeg?w=1000",
-    "imageFallback": "images/table-napkin.webp",
-    "description": "A lightweight linen napkin that pairs well with neutral tableware."
-  },
-  {
-    "id": "cups-set",
-    "name": "White Cup Set",
+    "id": "rosewater",
+    "name": "Rosewater",
+    "category": "Floral",
+    "notes": "Rose petals · Peony · White musk",
+    "grams": 160,
+    "burnHours": 23,
     "price": 310,
-    "category": "Coffee & Tea",
-    "image": "https://images.unsplash.com/photo-1520227404105-5f086396b3ba?auto=format&fit=max&w=1100&q=84",
-    "imageFallback": "images/cups-set.webp",
-    "description": "A set of white ceramic cups for serving coffee to a few guests."
+    "description": "Fresh rose petals and peony with a soft trace of white musk.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/39031669/pexels-photo-39031669.jpeg?w=1000",
+        "fallback": "images/rosewater.webp",
+        "alt": "Rosewater candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/19769052/pexels-photo-19769052.jpeg?w=1000",
+        "fallback": "images/candle-19769052.webp",
+        "alt": "A candle set among dried rose petals"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7557006/pexels-photo-7557006.jpeg?w=1000",
+        "fallback": "images/candle-7557006.webp",
+        "alt": "A jar candle surrounded by pink rose petals"
+      }
+    ]
   },
   {
-    "id": "cookware-set",
-    "name": "Orange Cookware Set",
-    "price": 415,
-    "category": "Cookware",
-    "image": "https://images.unsplash.com/photo-1556911164-1297abe8527c?auto=format&fit=max&w=1100&q=84",
-    "imageFallback": "images/cookware-set.webp",
-    "description": "Bright orange pots with fitted lids, shown as a matching set."
+    "id": "fig-leaf",
+    "name": "Fig Leaf",
+    "category": "Fresh",
+    "notes": "Fig leaf · Green tea · Cedar",
+    "grams": 200,
+    "burnHours": 29,
+    "price": 355,
+    "description": "Green fig leaf and tea open into a light, dry cedar finish.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6311850/pexels-photo-6311850.jpeg?w=1000",
+        "fallback": "images/fig-leaf.webp",
+        "alt": "Fig Leaf candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6311973/pexels-photo-6311973.jpeg?w=1000",
+        "fallback": "images/candle-6311973.webp",
+        "alt": "Green glass candle with a blank cream label"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8101908/pexels-photo-8101908.jpeg?w=1000",
+        "fallback": "images/candle-8101908.webp",
+        "alt": "A lit candle beside long green leaves"
+      }
+    ]
+  },
+  {
+    "id": "white-linen",
+    "name": "White Linen",
+    "category": "Fresh",
+    "notes": "Cotton blossom · Iris · White musk",
+    "grams": 180,
+    "burnHours": 26,
+    "price": 325,
+    "description": "An airy cotton blossom scent with a powdery hint of iris.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/6311839/pexels-photo-6311839.jpeg?w=1000",
+        "fallback": "images/white-linen.webp",
+        "alt": "White Linen candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6311976/pexels-photo-6311976.jpeg?w=1000",
+        "fallback": "images/candle-6311976.webp",
+        "alt": "Close-up of a clear glass candle"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6755742/pexels-photo-6755742.jpeg?w=1000",
+        "fallback": "images/candle-6755742.webp",
+        "alt": "A white candle on a wooden tray"
+      }
+    ]
+  },
+  {
+    "id": "spiced-orange",
+    "name": "Spiced Orange",
+    "category": "Warm",
+    "notes": "Orange peel · Cinnamon · Clove",
+    "grams": 200,
+    "burnHours": 29,
+    "price": 350,
+    "description": "Bright orange peel softened by cinnamon and a little clove.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/19202515/pexels-photo-19202515.jpeg?w=1000",
+        "fallback": "images/spiced-orange.webp",
+        "alt": "Spiced Orange candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6101296/pexels-photo-6101296.jpeg?w=1000",
+        "fallback": "images/candle-6101296.webp",
+        "alt": "Lit candle with dried citrus and foliage"
+      },
+      {
+        "url": "https://images.pexels.com/photos/15617994/pexels-photo-15617994.jpeg?w=1000",
+        "fallback": "images/candle-15617994.webp",
+        "alt": "Warm flame seen through a glass jar"
+      }
+    ]
+  },
+  {
+    "id": "honeyed-wood",
+    "name": "Honeyed Wood",
+    "category": "Warm",
+    "notes": "Honey · Sandalwood · Benzoin",
+    "grams": 220,
+    "burnHours": 32,
+    "price": 395,
+    "description": "Golden honey over sandalwood, with a touch of vanilla-like benzoin.",
+    "images": [
+      {
+        "url": "https://images.pexels.com/photos/7796988/pexels-photo-7796988.jpeg?w=1000",
+        "fallback": "images/honeyed-wood.webp",
+        "alt": "Honeyed Wood candle, primary photo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/4502459/pexels-photo-4502459.jpeg?w=1000",
+        "fallback": "images/candle-4502459.webp",
+        "alt": "Amber candle glowing on a wooden surface"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7407315/pexels-photo-7407315.jpeg?w=1000",
+        "fallback": "images/candle-7407315.webp",
+        "alt": "Warm candlelight across textured wood"
+      }
+    ]
   }
 ]
